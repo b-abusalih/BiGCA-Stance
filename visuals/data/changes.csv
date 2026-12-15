@@ -1,0 +1,5 @@
+truth,Lexical calibration,Calibrated BiGCA,direction,normalised_repeats,pairs
+2,1,2,recovered,1,2
+1,0,2,both wrong,1,1
+1,1,2,lost,3,3
+1,1,0,lost,1,1

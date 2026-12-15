@@ -1,0 +1,37 @@
+comparator,label,corrected,lost
+Majority,Favour,814,0
+Majority,Neutral,508,0
+Majority,Against,0,15
+Brand SVM,Favour,343,0
+Brand SVM,Neutral,351,29
+Brand SVM,Against,510,9
+Reply SVM,Favour,1,0
+Reply SVM,Neutral,5,13
+Reply SVM,Against,14,4
+Paired SVM,Favour,0,0
+Paired SVM,Neutral,0,5
+Paired SVM,Against,7,0
+Brand CNN,Favour,386,1
+Brand CNN,Neutral,183,30
+Brand CNN,Against,591,10
+Reply CNN,Favour,3,0
+Reply CNN,Neutral,16,3
+Reply CNN,Against,11,12
+Pooled CNN,Favour,3,0
+Pooled CNN,Neutral,16,3
+Pooled CNN,Against,10,14
+BiGCA,Favour,4,0
+BiGCA,Neutral,17,3
+BiGCA,Against,7,15
+Lexical calibration,Favour,0,0
+Lexical calibration,Neutral,0,4
+Lexical calibration,Against,2,0
+Calibrated reply CNN,Favour,0,0
+Calibrated reply CNN,Neutral,2,1
+Calibrated reply CNN,Against,2,0
+Calibrated pooled CNN,Favour,0,0
+Calibrated pooled CNN,Neutral,2,1
+Calibrated pooled CNN,Against,2,1
+Calibrated BiGCA,Favour,0,0
+Calibrated BiGCA,Neutral,0,0
+Calibrated BiGCA,Against,0,0
