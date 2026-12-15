@@ -1,0 +1,9 @@
+head,model,form,grouped_log_loss,macro_f1,selected
+lexical,Lexical calibration,additive,0.114876705704,0.963678550982,False
+lexical,Lexical calibration,margin,0.114876700090,0.963678550982,True
+reply,Calibrated reply CNN,additive,0.108611928079,0.966208397674,True
+reply,Calibrated reply CNN,margin,0.108886612470,0.966208397674,False
+pool,Calibrated pooled CNN,additive,0.108563518518,0.970684062672,True
+pool,Calibrated pooled CNN,margin,0.108816888615,0.969087541292,False
+full,Calibrated BiGCA,additive,0.109326270963,0.967933390434,True
+full,Calibrated BiGCA,margin,0.109526628656,0.967831063568,False

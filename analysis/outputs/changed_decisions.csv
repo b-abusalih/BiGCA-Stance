@@ -1,0 +1,8 @@
+record_id,source_group,truth,Lexical calibration,Calibrated BiGCA,normalised_repeats,direction
+OR00052,G0035,2,1,2,1,recovered
+OR10694,G2885,1,0,2,1,both wrong
+OR10701,G2892,2,1,2,1,recovered
+OR10785,G2971,1,1,2,3,lost
+OR10867,G2909,1,1,0,1,lost
+OR10910,G2971,1,1,2,3,lost
+OR11173,G2971,1,1,2,3,lost

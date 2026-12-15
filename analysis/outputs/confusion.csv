@@ -1,0 +1,37 @@
+model,actual,Favour,Neutral,Against
+Majority,Favour,0,0,835
+Majority,Neutral,0,0,634
+Majority,Against,0,0,958
+Brand SVM,Favour,471,233,131
+Brand SVM,Neutral,299,186,149
+Brand SVM,Against,326,190,442
+Reply SVM,Favour,813,17,5
+Reply SVM,Neutral,68,516,50
+Reply SVM,Against,9,16,933
+Paired SVM,Favour,814,11,10
+Paired SVM,Neutral,68,513,53
+Paired SVM,Against,7,15,936
+Brand CNN,Favour,429,364,42
+Brand CNN,Neutral,198,355,81
+Brand CNN,Against,294,302,362
+Reply CNN,Favour,811,2,22
+Reply CNN,Neutral,46,495,93
+Reply CNN,Against,4,10,944
+Pooled CNN,Favour,811,1,23
+Pooled CNN,Neutral,49,495,90
+Pooled CNN,Against,4,7,947
+BiGCA,Favour,810,1,24
+BiGCA,Neutral,50,494,90
+BiGCA,Against,4,3,951
+Lexical calibration,Favour,814,11,10
+Lexical calibration,Neutral,66,512,56
+Lexical calibration,Against,2,15,941
+Calibrated reply CNN,Favour,814,11,10
+Calibrated reply CNN,Neutral,66,507,61
+Calibrated reply CNN,Against,2,15,941
+Calibrated pooled CNN,Favour,814,11,10
+Calibrated pooled CNN,Neutral,66,507,61
+Calibrated pooled CNN,Against,2,14,942
+Calibrated BiGCA,Favour,814,11,10
+Calibrated BiGCA,Neutral,66,508,60
+Calibrated BiGCA,Against,2,13,943

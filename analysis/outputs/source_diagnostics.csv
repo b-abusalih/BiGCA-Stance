@@ -1,0 +1,4 @@
+split,rows,components,largest,brand_texts,reply_texts,mixed_brand,mixed_reply,both_mixed,template,placeholder
+test,2427,730,410,1675,1298,848,87,4,1975,0
+train,8644,2370,455,5425,4412,3571,110,7,6892,82
+validation,1218,548,23,924,822,274,2,0,918,0

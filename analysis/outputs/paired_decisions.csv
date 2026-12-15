@@ -1,0 +1,23 @@
+left,right,both_correct,left_only,right_only,both_wrong,disagree
+Calibrated BiGCA,Majority,943,1322,15,147,1414
+Calibrated BiGCA,Brand SVM,1061,1204,38,124,1272
+Calibrated BiGCA,Reply SVM,2245,20,17,145,45
+Calibrated BiGCA,Paired SVM,2258,7,5,157,16
+Calibrated BiGCA,Brand CNN,1105,1160,41,121,1221
+Calibrated BiGCA,Reply CNN,2235,30,15,147,75
+Calibrated BiGCA,Pooled CNN,2236,29,17,145,73
+Calibrated BiGCA,BiGCA,2237,28,18,144,75
+Calibrated BiGCA,Lexical calibration,2263,2,4,158,7
+Calibrated BiGCA,Calibrated reply CNN,2261,4,1,161,7
+Calibrated BiGCA,Calibrated pooled CNN,2261,4,2,160,6
+BiGCA,Majority,951,1304,7,165,1362
+BiGCA,Brand SVM,1055,1200,44,128,1279
+BiGCA,Reply SVM,2229,26,33,139,93
+BiGCA,Paired SVM,2230,25,33,139,90
+BiGCA,Brand CNN,1103,1152,43,129,1214
+BiGCA,Reply CNN,2246,9,4,168,18
+BiGCA,Pooled CNN,2250,5,3,169,15
+BiGCA,Lexical calibration,2235,20,32,140,82
+BiGCA,Calibrated reply CNN,2235,20,27,145,76
+BiGCA,Calibrated pooled CNN,2236,19,27,145,75
+BiGCA,Calibrated BiGCA,2237,18,28,144,75
