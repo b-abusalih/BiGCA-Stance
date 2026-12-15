@@ -1,0 +1,19 @@
+Fig. 1  The same acknowledgement conveys three different stances towards the service. The exchanges are illustrative.
+
+Fig. 2  Distribution of stance according to the presence of any account mention in the reply, including handles below the threshold in Table 2. Percentages are rounded independently.
+
+Fig. 3  Partitioning by connected component. Panel (a) illustrates the grouping rule. Panel (b) gives the numbers of components and source pairs in each partition.
+
+Fig. 4  The BiGCA architecture. (a) The attention weights sum to one down each column on the left and across each row on the right. (b) Gate coefficients for the word “department” in the reply. (c) Neural classification and subsequent calibration. The values in (a) and (b) are from the individual network fitted with seed 42.
+
+Fig. 5  Validation performance of the neural classifiers using the reply. Panel (a) averages ten fits at each epoch. Panel (b) counts the fits retained at each epoch using their individual validation scores.
+
+Fig. 6  Test macro-F1 before lexical calibration. Each circle represents one fit. The diamond denotes the score obtained after averaging ten probability vectors per pair. Vertical separation between circles within a row serves only to distinguish overlapping points.
+
+Fig. 7  Calibrated BiGCA minus each comparator in percentage points. The intervals are based on 5,000 paired bootstrap samples of complete test components.
+
+Fig. 8  The seven disagreements between lexical calibration and calibrated BiGCA. Three of the four new errors arise from a single reply paired with three brand messages.
+
+Fig. 9  Confusion matrices for the two BiGCA decision rules on the same 2,427 test pairs. Darker cells denote larger percentages within each row. Rounding may affect row totals.
+
+Fig. 10  The home loan enquiry. Panels (a) and (b) report the attention weights of the network fitted with seed 42, grouped by message segment (%). DM denotes a direct message. Panel (c) gives the class probabilities of the individual network, the ensemble and the two calibrated classifiers.
